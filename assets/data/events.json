@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "eventName": "Music Concert",
+    "category": "Music",
+    "organizer": "ABC Events",
+    "date": "10 July 2026",
+    "time": "6:30 PM",
+    "location": "Chennai",
+    "ticketPrice": 499,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=800",
+    "shortDescription": "Live music concert with famous artists.",
+    "fullDescription": "Enjoy a night full of music, lights, and performances from top artists.",
+    "venueDetails": "Nehru Stadium, Chennai",
+    "organizerInformation": "ABC Events India",
+    "availableSeats": 200,
+    "eventSchedule": [
+      "6:00 PM - Entry",
+      "6:30 PM - Opening Show",
+      "7:30 PM - Main Performance",
+      "9:30 PM - Closing"
+    ],
+    "photoGallery": [
+      "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=800",
+      "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800"
+    ],
+    "locationMap": "https://maps.google.com"
+  },
+  {
+    "id": 2,
+    "eventName": "Flutter Workshop",
+    "category": "Education",
+    "organizer": "GDG",
+    "date": "15 July 2026",
+    "time": "10:00 AM",
+    "location": "Bangalore",
+    "ticketPrice": 999,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800",
+    "shortDescription": "Learn Flutter from experts.",
+    "fullDescription": "Hands-on workshop covering Flutter basics to advanced apps.",
+    "venueDetails": "Tech Park Bangalore",
+    "organizerInformation": "Google Developer Group",
+    "availableSeats": 100,
+    "eventSchedule": [
+      "10:00 AM - Intro",
+      "11:00 AM - Basics",
+      "2:00 PM - Project",
+      "5:00 PM - Q&A"
+    ],
+    "photoGallery": [
+      "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800"
+    ],
+    "locationMap": "https://maps.google.com"
+  }
+]
